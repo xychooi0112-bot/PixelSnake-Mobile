@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#aaff00">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>PIXEL SNAKE</h1>
+
+        
+<div class="score-board">
+    SCORE: <span id="score">0</span>
+    <br>
+    HIGH SCORE: <span id="highScore">0</span>
+</div>
+<div class="difficulty-selector">
+    <label for="difficulty">DIFFICULTY:</label>
+    <select id="difficulty">
+        <option value="easy">EASY</option>
+        <option value="normal" selected>NORMAL</option>
+        <option value="hard">HARD</option>
+    </select>
+    </div>
+    <button id="soundBtn">SOUND: ON 🔊</button>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <p id="message">PRESS START TO PLAY</p>
+
+        <button id="startBtn">START GAME</button>
+
+        <p class="controls">
+            USE ARROW KEYS OR WASD TO MOVE
+        </p>
+        <p class="controls">
+    USE ARROW KEYS OR WASD TO MOVE
+</p>
+
+<div class="mobile-controls">
+    <button type="button" data-direction="UP">▲</button>
+
+    <div class="mobile-controls-row">
+        <button type="button" data-direction="LEFT">◀</button>
+        <button type="button" data-direction="DOWN">▼</button>
+        <button type="button" data-direction="RIGHT">▶</button>
+    </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #151515;
+    color: #00ff66;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.game-container {
+    width: 440px;
+    max-width: calc(100vw - 40px);
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px #006622;
+}
+
+.score-board {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+canvas {
+    background: #101010;
+    border: 4px solid #00ff66;
+    image-rendering: pixelated;
+    max-width: 100%;
+    height: auto;
+}
+
+#message {
+    margin: 15px;
+    color: #ffff66;
+}
+
+button {
+    background: #00ff66;
+    color: #151515;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-family: monospace;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #aaff00;
+}
+
+.controls {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #888;
+}
+#soundBtn {
+    display: block;
+    position: static;
+    margin: 10px auto;
+    align-self: center;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+}
+
+#message,
+#startBtn,
+.controls,
+.difficulty-selector {
+    align-self: center;
+    text-align: center;
+}
+
+/* MOBILE CONTROLS */
+.mobile-controls {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.mobile-controls-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mobile-controls button {
+    width: 58px;
+    height: 58px;
+    background: #101010;
+    color: #aaff00;
+    border: 2px solid #aaff00;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00cc55;
+    touch-action: none;
+    cursor: pointer;
+}
+
+.mobile-controls button:active {
+    background: #aaff00;
+    color: #101010;
+}
+
+/* SHOW CONTROLS ON MOBILE */
+
+@media (max-width: 768px) {
+    body {
+        margin: 0;
+        padding: 12px;
+        overflow-x: hidden;
+    }
+
+    .game-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    #gameCanvas {
+        width: min(88vw, 400px);
+        height: auto;
+        display: block;
+        margin: 12px auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .score-board {
+        font-size: 15px;
+    }
+
+    .mobile-controls {
+        display: flex;
+        margin-top: 16px;
+    }
+
+    .controls {
+        display: none;
+    }
+
+    #soundBtn,
+    #startBtn,
+    .difficulty-selector {
+        margin: 8px auto;
+    }
+    .mobile-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.mobile-controls-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.mobile-controls button {
+    width: 58px;
+    height: 58px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+}
+

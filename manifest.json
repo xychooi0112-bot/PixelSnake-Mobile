@@ -1,0 +1,11 @@
+
+{
+  "name": "Pixel Snake",
+  "short_name": "Pixel Snake",
+  "description": "A retro neon pixel snake game",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#aaff00",
+  "orientation": "portrait"
+}
